@@ -26,4 +26,4 @@ Welcome to the maksim wiki!у
    stopVisualR   t   AvatarR   t
    targetBlurR   t   targetFocusR!   R*   t   PlayerEventsR+   t   onArenaPeriodChanget   FalseR1   R0   R   R.   R;   (    (    (    s,   H:\Python27\uncompyle\Release\renderModel.pyt   <module>   s.   
 						
-			## ### # 
+			maksi61
